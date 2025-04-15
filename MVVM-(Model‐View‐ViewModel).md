@@ -16,7 +16,7 @@
     Acts as a bridge between the Model and the View. It holds and transforms data coming from the Model to a format usable by the View, and handles user input logic.
     → Example: ```UserViewModel```
 
-## 🛠️ How We Implement MVVM in Flutter
+## 🛠️ How we implement MVVM in Flutter
 
 We use the **MVVM pattern** in combination with ```Provider```.
 ### 📁 Our Folder Structure
