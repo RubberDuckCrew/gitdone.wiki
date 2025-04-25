@@ -24,15 +24,18 @@ We use the **MVVM pattern** in combination with ```Provider```.
 We follow a clean MVVM structure organized like this:
 ```
 lib/
-├── models/
-│   └── user.dart
-├── services/
-│   └── user_service.dart
+├── core/
+│   ├── models/
+│   │   └── user.dart
+│   └── theme/
+│       └── app_theme.dart
 └── ui/
-    ├── view_models/
-    │   └── user_view_model.dart
-    └── views/
-        └── user_page.dart
+    ├── _widgets/
+    │   └── custom_button.dart
+    └── feature_name/
+        ├── feature_name_screen.dart
+        ├── feature_name_view.dart
+        └── feature_name_view_model.dart
 ```
 
 ### 🧪 Example
