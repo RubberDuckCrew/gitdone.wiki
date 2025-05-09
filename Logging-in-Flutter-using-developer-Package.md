@@ -40,8 +40,8 @@ Although Dart does not enforce a specific set of log levels, you can follow comm
 | Level   | Value  | Usage Example                          |
 |---------|--------|----------------------------------------|
 | FINEST  | 300    | Detailed debugging messages           |
-| FINER   | 400    | More detailed debug information       |
-| FINE    | 500    | General debugging messages           |
+| DETAILED| 400    | More detailed debug information       |
+| GENERAL | 500    | General debugging messages           |
 | CONFIG  | 700    | Configuration-related logs           |
 | INFO    | 800    | Informational messages               |
 | WARNING | 900    | Potential issues that do not stop execution |
