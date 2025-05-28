@@ -7,5 +7,5 @@
 -   Development
     -   [Development Environment](https://github.com/RubberDuckCrew/gitdone/wiki/Development-Environment)
     -   [Logging](https://github.com/RubberDuckCrew/gitdone/wiki/Logging)
-    -   [MVVM-(Model‐View‐ViewModel)](<https://github.com/RubberDuckCrew/gitdone/wiki/MVVM-(Model‐View‐ViewModel)>)
+    -   [MVVM (Model‐View‐ViewModel)](<https://github.com/RubberDuckCrew/gitdone/wiki/MVVM-(Model‐View‐ViewModel)>)
     -   [Provider Dependency Injection](https://github.com/RubberDuckCrew/gitdone/wiki/Provider-Dependency-Injection)
