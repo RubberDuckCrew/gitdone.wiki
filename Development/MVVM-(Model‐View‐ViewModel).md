@@ -1,27 +1,29 @@
-## 🧱 What is MVVM?
+## What is MVVM?
 
 **MVVM (Model-View-ViewModel)** is a software architectural pattern that helps separate concerns in application development. It improves code organization, testability, and maintainability by splitting an app into three core components:
 
-## 🧩 Components
+## Components
 
-- **Model**:
+-   **Model**:
     The data layer. It includes business logic, domain models, and data services (e.g., API calls, database access).
-    → Example: ```User```,```UserService```
+    → Example: `User`,`UserService`
 
-- **View**:
+-   **View**:
     The UI layer. It consists of widgets and visual components that display data to the user and forward user interactions.
-    → Example: ```UserPage```, ```UserCardWidget```
+    → Example: `UserPage`, `UserCardWidget`
 
-- **ViewModel**:
+-   **ViewModel**:
     Acts as a bridge between the Model and the View. It holds and transforms data coming from the Model to a format usable by the View, and handles user input logic.
-    → Example: ```UserViewModel```
+    → Example: `UserViewModel`
 
 ## 🛠️ How we implement MVVM in Flutter
 
-We use the **MVVM pattern** in combination with ```Provider```.
-### 📁 Our Folder Structure
+We use the **MVVM pattern** in combination with `Provider`.
+
+### Folder Structure
 
 We follow a clean MVVM structure organized like this:
+
 ```
 lib/
 ├── core/
@@ -38,8 +40,10 @@ lib/
         └── feature_name_view_model.dart
 ```
 
-### 🧪 Example
-- **Model:** ```user.dart```
+### Example
+
+-   **Model:** `user.dart`
+
 ```dart
 class User {
   final String name;
@@ -49,7 +53,8 @@ class User {
 }
 ```
 
-- **Service:** ```user_service.dart```
+-   **Service:** `user_service.dart`
+
 ```dart
 class UserService {
   Future<User> fetchUser() async {
@@ -59,7 +64,8 @@ class UserService {
 }
 ```
 
-- **ViewModel:**```user_view_model.dart```
+-   **ViewModel:**`user_view_model.dart`
+
 ```dart
 import 'package:flutter/material.dart';
 import '../../../services/user_service.dart';
@@ -87,7 +93,9 @@ class UserViewModel extends ChangeNotifier {
   }
 }
 ```
-- **View:**```user_page.dart```
+
+-   **View:**`user_page.dart`
+
 ```dart
 class UserPage extends StatelessWidget {
   @override
