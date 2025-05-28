@@ -50,19 +50,19 @@ You can log messages at different levels of severity using the `Logger.log` meth
 To log errors, warnings or information, you can also use the `Logger.error`, `Logger.warning`, or `Logger.info` methods:
 
 ```dart
-Logger.error(
+Logger.logError(
   "An error occurred",
   classId,
-  error: e,
+  error,
   stackTrace: stackTrace,
 );
 
-Logger.warning(
+Logger.logWarning(
   "This is a warning message",
   classId,
 );
 
-Logger.info(
+Logger.logInfo(
   "This is an informational message",
   classId,
 );
