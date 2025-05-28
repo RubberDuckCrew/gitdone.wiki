@@ -1,4 +1,4 @@
-**GitDone Wiki**
+# GitDone Wiki
 
 -   [Home](https://github.com/RubberDuckCrew/gitdone/wiki)
 -   Contributing
