@@ -1,3 +1,22 @@
+### Requirements
+
+- Flutter SDK installed ([Install Flutter](https://docs.flutter.dev/get-started/install))
+- Dart (comes with Flutter)
+- Android device or emulator
+
+### Setup
+
+```bash
+flutter pub get
+flutter build apk
+```
+
+Then install the APK on your device or run with:
+
+```bash
+flutter run
+```
+
 ## TL;DR
 
 >📌 Make sure to place the github_flutter package at the same level as gitdone
