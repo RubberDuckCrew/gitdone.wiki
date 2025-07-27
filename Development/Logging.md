@@ -11,13 +11,13 @@ Logging is an essential part of application development. It helps in debugging, 
 Fist, you need to import the `logger` utility from your project:
 
 ```dart
-import 'package:gitdone/core/utils/logger.dart';
+import "package:gitdone/core/utils/logger.dart";
 ```
 
 Then, you need to define a `classId` that represents the context of your log messages. This is typically a string that identifies the class or module where the log is being generated.
 
 ```dart
-static final String classId = "com.GitDone.gitdone.*calling_file*";
+static const String _classId = "com.GitDone.gitdone.*calling_file*";
 ```
 
 Finally, you can log messages using the `Logger.log` method:
