@@ -1,6 +1,7 @@
 # GitDone Wiki
 
 -   [Home](https://github.com/RubberDuckCrew/gitdone/wiki)
+-   [Getting Started](https://github.com/RubberDuckCrew/gitdone/wiki/Getting-Started)
 -   Contributing
     -   [Contributing Conventions](https://github.com/RubberDuckCrew/gitdone/wiki/Contributing-Conventions)
     -   [Contributing via Forks](https://github.com/RubberDuckCrew/gitdone/wiki/Contributing-via-Forks)
