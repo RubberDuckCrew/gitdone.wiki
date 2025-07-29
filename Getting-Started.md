@@ -16,7 +16,7 @@ First things first, let's get you set up locally. Our [Development Environment](
 
 > We love contributions! Your insights and improvements are what keep this project, and this wiki, thriving.
 
-## Understanding Our Pipeline
+### Understanding Our Pipeline
 
 To understand how our continuous integration and continuous delivery (CI/CD) pipeline works, including how your code gets built, tested, and deployed, check out our [Understanding Our CI/CD Pipeline (Quick Guide)](https://github.com/RubberDuckCrew/gitdone/wiki/Understanding-Our-CI-CD-Pipeline-(Quick-Guide)) page.
 
