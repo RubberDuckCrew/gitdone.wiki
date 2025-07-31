@@ -2,9 +2,9 @@ To maintain a consistent and organized codebase, we have established the followi
 
 ## Commit Messages
 
-We use the [GitMoji](https://gitmoji.dev/) convention for commit messages without ```[scope?][:?]```. This helps us maintain clarity and consistency in our commit history. Here are some examples of commit messages:
+We use the [GitMoji](https://gitmoji.dev/) convention for commit messages without ```[scope?][:?]```, so we only put <intention> <message>. This helps us maintain clarity and consistency in our commit history. Here are some examples of commit messages:
 
--   `🐛 Fix error while user image is loading`
+-   ```:bug: Fix error while user image is loading``` -> `🐛 Fix error while user image is loading`
 -   `✨ Add editing todos`
 -   `📝 Update README with new installation instructions`
 
