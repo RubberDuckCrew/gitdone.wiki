@@ -6,7 +6,7 @@ Hey there! Thrilled to have you join our team and the project. This wiki is your
 
 ### Set Up Your Local Environment
 
-First things first, let's get you set up locally. Our [Development Environment](https://github.com/RubberDuckCrew/gitdone/wiki/Development-Environment) page has all the details you'll need to get your machine ready for action.
+First things first, let's get you set up locally. Our [Development Environment](https://github.com/RubberDuckCrew/gitdone/wiki/Development-Environment) page has all the details you'll need to get your machine ready for action. We also **require signed commits**. Take a look at [Requiring-Verified-Commits](https://github.com/RubberDuckCrew/gitdone/wiki/Requiring-Verified-Commits).
 
 ### Ready to Contribute?
 
