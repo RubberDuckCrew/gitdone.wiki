@@ -2,7 +2,7 @@ To maintain a consistent and organized codebase, we have established the followi
 
 ## Commit Messages
 
-We use the [GitMoji](https://gitmoji.dev/) convention for commit messages. This helps us maintain clarity and consistency in our commit history. Here are some examples of commit messages:
+We use the [GitMoji](https://gitmoji.dev/) convention for commit messages without ```[scope?][:?]```. This helps us maintain clarity and consistency in our commit history. Here are some examples of commit messages:
 
 -   `🐛 Fix error while user image is loading`
 -   `✨ Add editing todos`
