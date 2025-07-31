@@ -12,3 +12,4 @@
     -   [Provider Dependency Injection](https://github.com/RubberDuckCrew/gitdone/wiki/Provider-Dependency-Injection)
     -   [CI/CD Pipeline](https://github.com/RubberDuckCrew/gitdone/wiki/Understanding-Our-CI-CD-Pipeline-(Quick-Guide))
     -   [Requiring Verified Commits](https://github.com/RubberDuckCrew/gitdone/wiki/Requiring-Verified-Commits)
+    -   [App icon generation](https://github.com/RubberDuckCrew/gitdone/wiki/App-icon-generation)
